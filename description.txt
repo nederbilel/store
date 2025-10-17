@@ -1,0 +1,29 @@
+Color Palette:
+
+Used black, white, and pink/purple accents to create a modern, elegant, and trendy look suitable for a fashion store.
+
+Typography:
+
+Chose the Poppins font for clean readability and a modern feel.
+
+Layout & Responsiveness:
+
+Bootstrap grid system ensures the page is fully responsive on mobile, tablet, and desktop.
+
+Product cards are uniform in size for a professional catalog appearance.
+
+Carousel:
+
+A full-width hero carousel highlights featured products and promotions, drawing attention immediately upon page load.
+
+Buttons & Interactivity:
+
+“Shop Now” buttons added to each product card for user engagement.
+
+Hover effects applied for subtle interactivity and modern design feel.
+
+Footer & Navigation:
+
+Navbar is sticky and collapses on mobile for easy navigation.
+
+Footer includes social links for engagement and brand credibility.
